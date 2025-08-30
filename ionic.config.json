@@ -1,0 +1,7 @@
+{
+  "name": "e_voting",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
